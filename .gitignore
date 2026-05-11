@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Environment variables (contains API keys — never commit)
+.env
+.env.*
+.env.local
+
+# Virtual environment
+env/
+
+# Uploaded / test PPTX files
+*.pptx
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+
+# Runtime
+*.pid
+
